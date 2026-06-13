@@ -1,0 +1,6 @@
+{
+  "name": "Imposter DZ",
+  "description": "لعبة استنتاج اجتماعي فضائية ممتعة بأسلوب وثقافة جزائرية سطيفية مميزة!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
